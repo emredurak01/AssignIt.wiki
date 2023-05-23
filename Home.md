@@ -8,6 +8,8 @@ In the main page, we have Open Project, Help Menu, Exit options.
 
 # Configurations Page
 ![image](https://github.com/emredurak01/AssignIt/assets/73349492/2d352ee8-8d6f-4d7e-9b6c-de4bdd651b1b)
+
+
 This page opens when user presses "Open Project" button. In this page you can configure assignments by filling the blanks.
 
 
