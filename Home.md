@@ -6,8 +6,12 @@ AssignIt is a lightweight integrated assignment environment (IAE) for managing p
 
 In the main page, we have Open Project, Help Menu, Exit options.
 
+# Configurations Page
+![image](https://github.com/emredurak01/AssignIt/assets/73349492/2d352ee8-8d6f-4d7e-9b6c-de4bdd651b1b)
 
-# Creating a Project
+
+
+## Creating a Project
 In AssignIt, every folder which contains submission files with .zip extension, are considered an assignment project. Thus, having a folder like this is enough to create a project.
 
 
