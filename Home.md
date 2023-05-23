@@ -31,6 +31,10 @@ Click on the 'Run' button to start processing the student files. The software wi
 # Viewing Results
 Once the processing is complete, the software will display the results for each student, indicating whether their submission was successful or not. You can view these results within the software's interface, allowing you to assess the performance of each student's assignment. For outputs containing more than one line, all of them can be displayed by pressing the details button.
 
+![image](https://github.com/emredurak01/AssignIt/assets/73349492/c07aac21-8337-4552-9533-3b9ff4e80795)
+
+
+
 # Saving and Opening Projects
 The software allows you to update or save the config of your projects for future reference. Use the 'Config' option in the File menu to save your current project. You can reopen projects later by selecting 'Open Project' and navigating to the saved project / assignment folder .If the Delete Configuration button is used, the config in that assignment project (in the folder) is deleted. If the Save Configuration button is used, the configuration in the assignment project (folder) is saved.
 
