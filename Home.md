@@ -3,6 +3,7 @@ AssignIt is a lightweight integrated assignment environment (IAE) for managing p
 
 # Main Page
 ![image](https://github.com/emredurak01/AssignIt/assets/73349492/bea3d53e-5691-4a19-a794-60c040020b89)
+
 In the main page, we have Open Project, Help Menu, Exit options.
 
 
